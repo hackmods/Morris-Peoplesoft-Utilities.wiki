@@ -2,6 +2,8 @@
 
 Welcome! MPU is a Chrome extension for PeopleSoft Classic and Fluid, maintained by [hackmods](https://github.com/hackmods).
 
+**Latest release:** [v1.0.18](https://github.com/hackmods/Morris-Peoplesoft-Utilities/releases/tag/v1.0.18) (Field Inspector Classic / Fluid / Classic-in-Fluid fixes).
+
 ## Quick links
 
 - [Install](Install)
@@ -17,6 +19,7 @@ Welcome! MPU is a Chrome extension for PeopleSoft Classic and Fluid, maintained 
 - [Development](Development)
 - [Migrating from PS Utilities](Migrating-from-PS-Utilities)
 - [FAQ](FAQ)
+- [Future enhancements (repo backlog)](https://github.com/hackmods/Morris-Peoplesoft-Utilities/blob/main/docs/findings/future-enhancements.md)
 
 ## Credits
 

@@ -3,11 +3,22 @@
 | Action | How |
 |---|---|
 | Open popup toggles | Click extension icon |
+| Open Side Panel | Popup → Side panel (Favorites + Page Info) |
 | Open Options | Popup → Options, or right-click extension → Options |
-| Page Info | Bar → Page Info |
-| Toggle Field Inspector | Bar → Inspect; **Escape** exits |
-| Toggle Trace | Bar → Trace ON/OFF |
-| Add Favorite | Bar → ★ |
+| First-run checklist | Options onboarding (shown after install until dismissed) |
+| Page Info | Bar → Page Info · **Alt+Shift+P** (includes ToolsRel tips) |
+| Page Tabs | Bar → Page Tabs (when delivered multi-page links exist) |
+| Copy Page Info Markdown | Page Info dialog → Copy Markdown |
+| Compare Page Info | Page Info dialog → Compare clipboard |
+| Toggle Field Inspector | Bar → Inspect · **Alt+Shift+I** (per-field orange icons on Classic/Fluid/Classic-in-Fluid); hover Rec/Fld/Row; click to lock; **Escape** exits |
+| Copy locked field | Bar → Copy field · **Alt+Shift+C** (format: `RECORD.FIELD` / `&Record.FIELD` / `GetField` — Options or bar) |
+| Toggle Trace | Bar → Trace ON/OFF (🔒 = missing UTILITIES security) |
+| Trace presets | Options → Tracing → Off / Default / SQL / PeopleCode / Verbose |
+| Go to component | Bar → Go to · **Alt+Shift+G** (Menu.Component.Market + optional params) |
+| Add Favorite | Bar → ★ (optional Page Info template + notes) |
+| Open favorite / recent | Favorites dropdown · Recent dropdown; optional **New win** checkbox |
+| Filter Favorites | Bar filter box next to Favorites dropdown (grouped by Category) |
+| Classic/Fluid scopes | Options → Features → UI scope selects for Inspect / search helpers |
 | Close dialogs | **Escape** or Close button |
 
-PeopleSoft itself defines many shortcuts; MPU avoids claiming global accelerators in v1 to reduce conflicts. Prefer bar buttons.
+MPU uses **Alt+Shift** accelerators so it does not steal PeopleSoft **CTRL+J** (System Information).
